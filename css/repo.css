@@ -234,14 +234,6 @@ a[href$=".json"] .file-icon {
   white-space: nowrap;
 }
 
-.package-layout {
-  grid-template-columns: minmax(0, 1fr);
-}
-
-.package-layout .layout-main > .card {
-  min-width: 0;
-}
-
 .package-intro {
   max-width: 80ch;
   margin: 0 0 1rem;
@@ -386,6 +378,26 @@ a.package-name:hover {
 .package-version-cell,
 .package-upstream-cell {
   white-space: nowrap;
+}
+
+.package-latest-cell,
+.package-latest-head {
+  text-align: center;
+  white-space: nowrap;
+}
+
+.package-latest {
+  display: inline-block;
+  font-size: 1rem;
+  line-height: 1;
+}
+
+.package-latest-yes {
+  color: #2da44e;
+}
+
+.package-latest-no {
+  color: #cf222e;
 }
 
 .package-version,
