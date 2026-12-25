@@ -29,12 +29,18 @@ jobs:
         run: sudo apt install xsltproc
       - name: generate index page
         run: make
+      # 软件包列表页（repo.debiancn.org/packages.html）读取本仓库根目录的
+      # packages-upstream.json；这里每天从上游项目刷新并随站点一起提交。
+      - name: update upstream versions
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update-upstream.py
       - name: collect referenced static assets
         run: |
           set -euo pipefail
           rm -rf deploy
           mkdir -p deploy
-          cp index.html privacy-terms.html deploy/
+          cp index.html privacy-terms.html packages-upstream.json deploy/
           # 页面中引用的 ./css ./js ./images 资源，以及样式表 url(...) 引用的资源
           {
             grep -ohE '\./(css|js|images)/[A-Za-z0-9._/-]+' index.html privacy-terms.html repo.html || true
@@ -70,6 +76,9 @@ jobs:
           git config --local user.name "github-actions[bot]"
           rm -rf css js images index.html privacy-terms.html
           cp -a new-site/index.html new-site/privacy-terms.html .
+          if [ -f new-site/packages-upstream.json ]; then
+            cp -a new-site/packages-upstream.json .
+          fi
           for d in css js images; do
             if [ -d "new-site/$d" ]; then
               cp -a "new-site/$d" .
