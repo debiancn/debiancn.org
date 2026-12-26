@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-25",
+  "updated": "2026-12-26",
   "note": "上游版本参考各项目官方发布、Arch Linux 官方仓库与 AUR 等公开渠道，由社区维护并每日更新。",
   "packages": {
     "anydesk": "8.1.1",
@@ -15,7 +15,7 @@
     "devdocs": "1.2.0",
     "dive": "0.13.1",
     "dns-over-https": "2.4.0",
-    "dufs": "0.48.0",
+    "dufs": "0.49.0",
     "fooyin": "0.16.2",
     "fooyin-dbgsym": "0.16.2",
     "foxitreader": "2.4.5.0727",
@@ -35,7 +35,7 @@
     "komorebi-dbgsym": "2.2.1",
     "kreogist-mu": "1.0.0beta5",
     "lazydocker": "0.25.2",
-    "lazygit": "0.68.0",
+    "lazygit": "0.69.0",
     "libaria2-fast-0": "1.37.0",
     "libaria2-fast-0-dbgsym": "1.37.0",
     "libaria2-fast-0-dev": "1.37.0",
