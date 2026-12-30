@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-28",
+  "updated": "2026-12-30",
   "note": "上游版本参考各项目官方发布、Arch Linux 官方仓库与 AUR 等公开渠道，由社区维护并每日更新。",
   "packages": {
     "anydesk": "8.1.1",
@@ -19,8 +19,8 @@
     "fooyin": "0.16.2",
     "fooyin-dbgsym": "0.16.2",
     "foxitreader": "2.4.5.0727",
-    "frpc": "0.72.1",
-    "frps": "0.72.1",
+    "frpc": "0.73.0",
+    "frps": "0.73.0",
     "gifski": "1.34.0",
     "golang-github-burntsushi-freetype-go-dev": "0.0~git20160920",
     "golang-github-burntsushi-graphics-go-dev": "0.0~git20160920",
