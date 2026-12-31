@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "note": "上游版本参考各项目官方发布、Arch Linux 官方仓库与 AUR 等公开渠道，由社区维护并每日更新。",
   "packages": {
     "anydesk": "8.1.1",
@@ -61,9 +61,9 @@
     "oracle-java8-jdk": "8u501",
     "overture": "1.8",
     "python3-dae": "1.0.2",
-    "qbittorrent-enhanced": "5.3.1.10",
-    "qbittorrent-enhanced-dbg": "5.3.1.10",
-    "qbittorrent-enhanced-nox": "5.3.1.10",
+    "qbittorrent-enhanced": "5.3.2.10",
+    "qbittorrent-enhanced-dbg": "5.3.2.10",
+    "qbittorrent-enhanced-nox": "5.3.2.10",
     "rsync-huai": "3.1.2",
     "rsync-huai-dbgsym": "3.1.2",
     "simplenote": "2.27.3",
